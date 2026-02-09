@@ -3,7 +3,7 @@ import { loginPage } from '../pages/loginPage'
 import { homePage } from '../pages/homePage'
 
 describe('Login', () => {
-  it.only('Deve logar com sucesso', () => {
+  it('Deve logar com sucesso', () => {
     cy.start()
 
     loginPage.login(VALID_USER, VALID_PASSWORD)
