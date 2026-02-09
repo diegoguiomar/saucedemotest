@@ -3,7 +3,7 @@ import { loginPage } from '../pages/loginPage'
 import { homePage } from '../pages/homePage'
 
 describe('Login', () => {
-  it('Deve logar com sucesso', () => {
+  it.only('Deve logar com sucesso', () => {
     cy.start()
 
     loginPage.login(VALID_USER, VALID_PASSWORD)
@@ -12,6 +12,7 @@ describe('Login', () => {
     homePage.verifyPrimaryHeader()
     homePage.verifySecondaryHeader()
     homePage.verifyInventory()
+    homePage.verifyFooter()
 
     cy.getCookie('session-username').should('exist')
 

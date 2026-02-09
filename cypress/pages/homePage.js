@@ -63,6 +63,26 @@ export const homePage = {
     },
     
     verifyFooter() {
+        cy.get('[data-test="social-twitter"]')
+            .should('be.visible')
+            .and('have.attr', 'href', 'https://twitter.com/saucelabs')
+            .and('have.attr', 'target', '_blank')
+            .and('have.text', 'Twitter')
 
+        cy.get('[data-test="social-facebook"]')
+            .should('be.visible')
+            .and('have.attr', 'href', 'https://www.facebook.com/saucelabs')
+            .and('have.attr', 'target', '_blank')
+            .and('have.text', 'Facebook')
+
+        cy.get('[data-test="social-linkedin"]')
+            .should('be.visible')
+            .and('have.attr', 'href', 'https://www.linkedin.com/company/sauce-labs/')
+            .and('have.attr', 'target', '_blank')
+            .and('have.text', 'LinkedIn')
+
+        cy.get('[data-test="footer-copy"]')
+            .should('be.visible')
+            .and('have.text', '© 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy')
     }
 }
