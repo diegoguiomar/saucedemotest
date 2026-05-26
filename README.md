@@ -158,17 +158,6 @@ Plataforma fictícia de e-commerce desenvolvida pela Sauce Labs, utilizada para 
 
 ---
 
-## 📈 Próximas Evoluções (sugestões)
-
-* Integração com CI (GitHub Actions)
-* Relatórios com Mochawesome ou Allure
-* Testes de API
-* Execução paralela
-* Massa de dados dinâmica
-* Variáveis de ambiente
-
----
-
 ## 👨‍💻 Autor
 
 Diego Guiomar Felgueiras
