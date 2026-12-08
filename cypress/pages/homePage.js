@@ -63,11 +63,11 @@ export const homePage = {
     },
     
     verifyFooter() {
-        cy.get('[data-test="social-twitter"]')
+        cy.get('[data-test="social-x"]')
             .should('be.visible')
-            .and('have.attr', 'href', 'https://twitter.com/saucelabs')
+            .and('have.attr', 'href', 'https://x.com/saucelabs')
             .and('have.attr', 'target', '_blank')
-            .and('have.text', 'Twitter')
+            .and('have.text', 'X')
 
         cy.get('[data-test="social-facebook"]')
             .should('be.visible')
